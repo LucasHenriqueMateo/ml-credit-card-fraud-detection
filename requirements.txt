@@ -1,0 +1,9 @@
+pandas
+numpy
+seaborn
+matplotlib
+imbalanced-learn
+scikit-learn
+xgboost
+tensorflow
+kaggle
